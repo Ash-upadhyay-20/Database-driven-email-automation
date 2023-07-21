@@ -40,5 +40,4 @@ contract MyToken {
     }
 
 }
-
-# assignment2
+# ethavax1
